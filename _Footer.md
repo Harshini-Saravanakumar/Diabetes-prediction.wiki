@@ -1,1 +1,1 @@
-[anaconda installation link:](https://docs.anaconda.com/anaconda/install/windows/) 
+[anaconda installation ](https://www.anaconda.com/products/individual)
